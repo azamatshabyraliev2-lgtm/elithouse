@@ -1,0 +1,20 @@
+#btn {
+    width: 120px;
+    height: 36px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.content {
+    width: 800px;
+    height: 700px;
+    border: 2px solid blue;
+}
+
+#block {
+    width: 100px;
+    height: 100px;
+    border: 2px solid red;
+}
